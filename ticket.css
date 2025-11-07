@@ -1,0 +1,284 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-image:url("bg.png");
+}
+
+.contanier1{
+margin: 20px auto;
+  width:1200px;
+  height:800px;
+  padding: 10px 20px 30px;
+  background-color:rgb(61, 120, 162);
+  color: black;
+  font-size: 30px;
+    border-radius: 10px;
+  
+    
+}
+.nav-links{
+    text-align: center;
+    margin-top: 20px;
+    border: 10px solid rgb(249, 245, 245);
+    border-radius: 30px;
+    background-color:rgb(249, 246, 246);
+    
+}
+
+.nav-links li{
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+    border: 5px solid rgba(248, 246, 246, 0.97);
+    padding:10px;
+    border-radius: 30px;   
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: capitalize;
+    cursor: pointer;
+
+}
+.hero{
+    position: relative;
+    width: 520px; /* match the image width */
+    margin: 10px auto 0 auto; /* centered in the container */
+}
+
+.hero .image1{
+    display: block;
+    width: 100%;
+    height: 600px;
+    border-radius: 8px;
+    position: relative;
+    bottom: 45px;
+}
+
+.hero-text{
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1000px;
+    text-align: center;
+    pointer-events: none; /* let clicks pass through to image if needed */
+}
+
+
+.content1{
+    position: relative;
+    bottom:90px;
+    left:30px; 
+    text-transform: capitalize;
+    font-size:50px;
+    letter-spacing:15px;
+    color: white;
+}
+    
+.content2{
+    position: relative;
+    bottom:85px;
+    text-transform: capitalize;
+    letter-spacing:10px;
+    font-size: 40px;
+    color: white;
+}
+   
+
+.action{
+    background:rgb(4, 4, 226);
+    color: white;
+    position: relative;
+    left:60px;
+}
+
+.action1{
+    background-color: blue;
+}
+
+.action3{
+    position: relative;
+    right:60px;
+}
+
+.btn{
+    background-color: blue;
+    color: white;
+    border-radius: 50px;
+   padding: 10px auto;
+   text-transform: capitalize;
+   width: 200px;
+   height: 30px;
+   position: relative;
+   bottom: 415px;
+   left:80px;
+   cursor: pointer;
+}
+
+.content5{
+    position: relative;
+    bottom:420px;
+    text-transform: capitalize;
+    letter-spacing:1px;
+
+}
+
+.content4{
+    position: relative;
+    bottom:430px;
+    text-transform: capitalize;
+    letter-spacing:1px;
+}
+
+.tree1{
+        margin: 20px 40px;
+        width: 360px;
+        padding: 14px 18px;
+        background-color: white;
+        border-radius: 18px;
+        /* keep tree1 in normal flow so its children are visually inside */
+        position: relative;
+        bottom:410px;
+        left: 150px;
+        height:360px;
+        box-shadow: 0 6px 18px rgba(15,40,60,0.08);
+}
+
+.btn1{
+    width:180px;
+    height: 40px;
+    border-radius: 18px;
+    box-sizing: border-box;
+    font-weight: bold;
+    color: white;
+    background:#de0505;
+    margin: 5px;
+    cursor: pointer;
+    letter-spacing: 4px;
+    text-transform: capitalize;
+    position: relative;
+    bottom: 30px;
+
+}
+
+.checkbox1{
+    display: flex;
+    gap: 12px;
+    align-items: center; /* vertically center radio and text */
+    justify-content: flex-start;
+    padding: 10px 5px;
+    position: relative;
+    bottom: 30px;
+}
+
+.checkbox1 label{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #333;
+}
+
+.checkbox1 input{
+    /* radios don't need a heavy border; keep default radio look */
+    margin: 0;
+    padding: 0;
+    width: auto;
+    height: auto;
+    cursor: pointer;
+}
+
+.image2{
+    width:60px;
+    height:60px;
+    margin: none; 
+    cursor: pointer;
+    position: relative;
+    right: 5px;
+    bottom:5px;
+    
+
+
+}
+.l1{
+    width:200px;
+    height:100px;
+    margin:10px 350px;
+    position: relative;
+    bottom:1200px;
+    left: 650px;
+    margin: none;
+    background-color: blue;
+}
+
+.route{
+    /* Stack each field vertically with its own bordered box */
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0; /* align to tree1 padding */
+    padding: 8px;
+    border-radius: 8px;
+    background: transparent; /* use tree1 background */
+    border: none;
+}
+.field,.field1{
+    /* Stack label and input vertically */
+    display: flex;
+    flex-direction: column;
+    gap:1px;
+    font-size:bold;
+    position: relative;
+    bottom: 40px;
+    height: 38px;
+   
+    
+
+}   
+
+
+.logoimage{
+    width:60px;
+    height:60px;
+    position: relative;
+    bottom: 1170px;
+    left: 190px;
+}
+
+.heading1{
+    position: relative;
+    bottom:1245px;
+    left: 880px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:60px;
+}
+.heading1::first-letter{
+    text-transform: uppercase;
+    color: red;
+}
+
+.underimage{
+    width: 1500px;
+    height: auto;
+    position: relative;
+    bottom: 400px;
+
+}
+.heading{
+     position: relative;
+    bottom:1245px;
+    left:950px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:50px;
+    text-transform: capitalize;
+
+}
+
+
